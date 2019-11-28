@@ -10,5 +10,3 @@ While the channels for digital consumers to access their personal information ar
 
 # Mission
 Dataforme.xyz aims to popularize the Right of Access to the average digital consumer while leaving him/her in control.
-
-# The solution
