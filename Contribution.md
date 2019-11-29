@@ -1,17 +1,30 @@
 uh - oh this is not really planned out yet.
 
-# Summary of whats needed:
+# Developing
 * branch to develop in
 * how to run tests
 * how to set up things locally for development
+* how to add a link to separate how to add new webservice page
+
+# How to add a new webservice.
+
+None of this is automated yet. Having shell scripts create folders would be nice.
+Overview of the process
+1. Create a folder for the webservice and populate it with: 
+>* `main.js`, `webservice.css` `webservice.html` `webservice_precompiled.json` and instructions.
+2. Create entrypoints in `webpack.config.js`.
+3. Create a `webserviceAnalyzer.js` class that extends `baseAnalyzer`.
+4. Get a nice svg for webservice and save it in `/images/icons/<webservice>_inline.svg`.
+5. Add links to `/page-index/main.js`
+
+To add a webservice you first need to create a `page-<service-name>` folder. That folder should contain:
+* an instructions subfolder - with pictures and a `instructions.json` file. 
 * how to add a new webservice
 1. Create page-<service-name> folder in source
 2. Create a main.js and index.html for <service-name>
 3. Create a scss file for <service-name> and put it in // TODO
 4. Create a <service-name> analyzer that extends baseAnalyzer
 5. Create a folder under `images/<service-name>-insturctions`
-
-# How to add a new webservice.
 
 ### Adding instructions
 To add an instruction set the following edits need to be made to `src/js/factories/insFactory.js`.
