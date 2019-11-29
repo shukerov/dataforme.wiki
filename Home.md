@@ -9,4 +9,4 @@ Privacy laws, such as the [GDPR](https://ec.europa.eu/info/law/law-topic/data-pr
 While the channels for digital consumers to access their personal information are mostly functional (especially for big businesses), a lot of problems remain. For once digital consumers are widely unaware of their right of access. The data is not presented in a very digestable manner, and can be hard to interpret for people without much technological experience. 
 
 # Mission
-Dataforme.xyz aims to popularize the Right of Access to the average digital consumer while leaving him/her in control.
+To provide people with more control over their personal data.
