@@ -1,22 +1,75 @@
 # How to add a new webservice.
 
-None of this is automated yet. Having shell scripts create folders would be nice.
-Overview of the process
-1. Create a folder for the webservice and populate it with: 
->* `main.js`, `webservice.css` `webservice.html` `webservice_precompiled.json` and instructions.
-2. Create entrypoints in `webpack.config.js`.
-3. Create a `webserviceAnalyzer.js` class that extends `baseAnalyzer`.
-4. Get a nice svg for webservice and save it in `/images/icons/<webservice>_inline.svg`.
-5. Add links to `/page-index/main.js`
+Note: None of this is automated yet. Having shell scripts create folders would be nice.
 
-To add a webservice you first need to create a `page-<service-name>` folder. That folder should contain:
-* an instructions subfolder - with pictures and a `instructions.json` file. 
-* how to add a new webservice
-1. Create page-<service-name> folder in source
-2. Create a main.js and index.html for <service-name>
-3. Create a scss file for <service-name> and put it in // TODO
-4. Create a <service-name> analyzer that extends baseAnalyzer
-5. Create a folder under `images/<service-name>-insturctions`
+## An overview of the process
+1. [Create a folder `page-<webservice>` in src](#initialize).
+2. [Create an entrypoint in `webpack.config.js`](#webpack).
+3. [Get a `svg` icon and a background color for the webservice](#style).
+4. [Add a link to the page on the landing page](#index).
+
+## Initialize
+Initialize the webservice by creating a folder in the `src` directory named `page-webservice`. That folder should contain:
+* `main.js` - this is page contains the javascript that will run on that webservice page
+* `webserviceAnalyzer.js` - this file handles the unzipping and analysis of the given webservice page
+* `webservice.html` - this file contains the html for the given webservice
+* `webservice.scss` - this file contains the styles for the given webservice
+* `instructions` - this directory contains the images and text for the download instructions for the given webservice
+* `fake_data.json` - this files contains the fake data that will be used for previewing a report.
+
+To speed up the creation of these files you can run `yarn run new_webservice`. Replace all instances of the word `webservice` with the name of the webservice you are trying to add.
+
+## Webpack
+Webpack requires a definition of an entry point to build its internal dependency graph. You can read more about it [here](https://webpack.js.org/concepts/). In the context of this project, what you need to extend the return statement on `line 11`:
+
+```javascript
+  ...
+  return {
+    entry: {
+      index: './src/page-index/main.js',
+      facebook: './src/page-facebook/main.js',
+      spotify: './src/page-spotify/main.js',
+      tinder: './src/page-tinder/main.js',
+      webservice: './page-webservice/main.js
+    },
+  ...
+```
+
+You also need to extend the `plugin` array with a new `HtmlWebPlugin` instance on `line 86`:
+
+```javascript
+  ...
+      new HtmlWebPackPlugin({
+        template: "./src/page-webserivce/webservice.html",
+        chunks: ['webservice'],
+        filename: "./webservice.html"
+      }),
+  ...
+```
+
+## Style
+
+Find a nice `svg` icon and add it to `src/assets/images/webservice-icons`. The naming convention for that svg file is `webservice_inline.svg`, where webservice is once again replaced with the name of the webservice you are adding.
+
+To add some color you need to declare global scss variables in `src/assets/styles/_globalvariables.scss`. Here is an example of how to that:
+```css
+$tinder: linear-gradient(262deg, #ff7854, #fd267d);
+$tinder-static: #ff7854;
+```
+
+## Index
+
+Finally we will make the new webservice accesible from the landing page. Open `src/page-index/main.js` and add the code below to `line 25`:
+```javascript
+  ...
+  let routes = {
+    'facebook': facebook,
+    'spotify': spotify,
+    'tinder': tinder,
+    'webservice': webserivce
+  };
+  ...
+```
 
 ### Adding instructions
 To add an instruction set the following edits need to be made to `src/js/factories/insFactory.js`.
@@ -53,48 +106,3 @@ Next extend the if else statement on `line 84` in the class constructor like thi
     }
    ...
 ```
-
-### Finally...
-Boiler plate for `src/page-<webservice-name>/main.js`
-
-```javascript
-// JS imports:
-import { NavBar } from '../js/components/navBar.js';
-import { FilePicker } from '../js/components/filePicker.js';
-import { reportFactory } from '../js/factories/reportFactory.js';
-import { insFactory } from '../js/factories/insFactory.js';
-
-// CSS imports:
-import '../styles/spotify.scss';
-import website_icon from '../images/icons/spotify_inline.svg';
-
-let instructions = new insFactory('spotify', document.getElementById('instructions-container'));
-let rRender = new reportFactory('red');
-let nBar = new NavBar();
-let fPicker = new FilePicker(rRender.reportContainer);
-// let analyzer = new TinderAnalyzer(renderReport);
-
-let websiteIcon = document.getElementById('website-icon');
-websiteIcon.innerHTML = website_icon;
-
-// TODO: refactor as helper
-let previewBtn = document.getElementById('nav-preview-item');
-previewBtn.onclick = () => {
-  renderReport(true);
-};
-
-kickStartReport();
-
-function kickStartReport() {
-  if (!DEBUG_MODE) {
-    fPicker.onUpload((file) => { analyzer.init(file) });
-  }
-  else {
-    renderReport(true);
-  }
-}
-
-function renderReport(fakeData) {
-}
-```
-# info for stage and deployment process...
