@@ -72,37 +72,21 @@ Finally we will make the new webservice accesible from the landing page. Open `s
 ```
 
 ### Adding instructions
-To add an instruction set the following edits need to be made to `src/js/factories/insFactory.js`.
-
-The 'insns' variable at the top of file needs to be extended with the path of the instructions you are adding.
-
-Example below:
-```javascript
-  const insns =
-  ...
-  'spotify': [ 
-    {
-      image: './step1-web.jpg',
-      ins: "Open your browser of choice, and enter 'tinder.com' in the address bar."
-    },
-    {
-      image: './step2-web.jpg',
-      ins: "Open your browser of choice, and enter 'tinder.com' in the address bar."
-    },
-    {
-      image: './step3-web.jpg',
-      ins: "Open your browser of choice, and enter 'tinder.com' in the address bar."
-    }
-  ],
-  ...
+To add an instruction set add the webservice to `src/js/constants.js` like so:
+```javascvript
+...
+const WEBSITES = ['facebook', 'spotify', 'tinder', 'webservice'];
+...
 ```
 
 Next extend the if else statement on `line 84` in the class constructor like this:
+
 ```javascript
    ...
-   else if (website === 'spotify') {
-      this.imagesPath = require.context('../../images/spotify-instructions', true);
-      this.instructions = insns['spotify'];
+    else if (website === 'webservice') {
+      ins_context = require.context('../../page-webservice/instructions', true);
     }
    ...
 ```
+
+Finally add your images under `src/page-webservice/instructions` and don't forget to update `src/page-webservice/instructions/instructions.json`. That file associates the written instruction with the image. You can use html tags in the written instructions.
