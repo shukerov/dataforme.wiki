@@ -36,24 +36,28 @@ Once you clone this repo, the directory structure should look something like thi
 └── tests
 ```
 
-Under `dist` directory you can find the website after it is compiled by `webpack`.
-Under `skeleton` directory you can the boilerplate files for creating a new web service.
-Under `src` you can find the source code. Jump to [this](Source-Code-Overview) section if you want to know more.
-Under `tests` you can find the tests.
+* Under `dist` directory you can find the website after it is compiled by `webpack`.
+* Under `skeleton` directory you can the boilerplate files for creating a new web service.
+* Under `src` directory you can find the source code. Jump to [this](#Source-Code-Overview) section if you want to know more.
+* Under `tests` directory you can find the tests.
 
 
 # Source Code Overview
 
-All source code can be found in the `src/` directory.
+All source code can be found in the `src/` directory. Quick overview:
+* `pages` diretory contains all web service pages, and the index page. [Read More ...](#pages-in-depth)
+* `assets` directory contains images, icons, fonts and partials. [Read More...](#assets-in-depth)
+* `styles` directory contains all css. This project uses Sass for styling. [Read More...](#styles-in-depth)
+* `js` directory containing all javascript files. [Read More...](#javascript-in-depth)
 
-Every directory under `pages` represents the individual web service page. With the exception of `page-index` which is the landing page of the website.
-Each web service page follows the format of `page-<web-service-name>`.
+## Pages in depth
 
-Under `styles` all the scss can be found:
-TODO: break down the style directory conventions
+Every directory under `pages` represents an individual web service page.
+They all folow the format of `page-<web-service-name>`, with the exception of `page-index` which is the landing page of the website.
 
-Under `js` all javascript can be found:
-TODO: break down the javascript directory conventions
+Every web-service has a
+* an `analyzer`
+* an `html` file
+* a `scss` file for styling 
+* an `instructions` directory with images, and instructions for a specific web service. 
 
-Under `assets` you can find images, and icons, and partials.
-TODO: should fake data and instructions be found under the `page-<web-service-name>`?
