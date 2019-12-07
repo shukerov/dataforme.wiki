@@ -17,7 +17,7 @@ Initialize the webservice by creating a folder in the `src` directory named `pag
 * `instructions` - this directory contains the images and text for the download instructions for the given webservice
 * `fake_data.json` - this files contains the fake data that will be used for previewing a report.
 
-The majority of the code you need to add is contained the files above. This [commit]() of me adding `Instagram` as a we service might be helpful.
+The majority of the code you need to add is contained the files above. This [commit](https://github.com/shukerov/dataforme/commit/8c6fcb0fd7a652f7461cf3798581ab776ca4fced) of me adding `Instagram` as a we service might be helpful.
 
 To speed up the creation of these files you can run `yarn run new_webservice`. Replace all instances of the word `webservice` with the name of the webservice you are trying to add.
 
