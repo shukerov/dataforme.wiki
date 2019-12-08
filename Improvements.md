@@ -19,7 +19,7 @@ Brace yourself that list is going to be long...
     * option 2 - add popups :( (it will be annoying for the user
 * Report loading page needs some better styling very badly.
 * Report pages need instructions of how to request data deletion
-* The navigation is not very functional right now...
+* The navigation is not very user friendly right now...
     * needs to be moved to the left hand side
     * changed to a hamburger
     * bigger for mobile
@@ -27,7 +27,7 @@ Brace yourself that list is going to be long...
 * The tests are inexistant basically.
     * sample zip files need to be generated
     * unzipping and rendering on the page needs to be tested for each web service
-* A smarter command then `yarn run new_webservice`. Would speed up the addition of new web services.
+* A smarter command than `yarn run new_webservice`. Would speed up the addition of new web services.
     * it should not only copy boilerplate code but fill it in with the web service name
 * Use `Faker` or something similar to generate fake data faster.
 * website should have an export report functionality, that can optionally anonymize the data.

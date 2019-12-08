@@ -67,7 +67,7 @@ The `webserviceAnalyzer.js` is responsible for extracting the zip file, manipula
 
 ## Assets in depth
 
-The assets folder is very standart.
+The assets folder is very standard.
 
 All images can be found under `images`, they are further broken down into:
 * `logos` directory containing webservices logos.
@@ -128,10 +128,10 @@ You can find the edited library in the `zip-js-modified` directory.
 
 The `components` directory contains components, that are reused by different web services. Currently the list is pretty small:
 
-* `filePicker.js` - contains logic for filePicker component
-* `loadBar.js` - contains logic for progress bar which is rendered while analyzer runs
-* `navBar.js` - contains navBar logic 
-* `toolTip.js` - contains toolTip logic
+* `filePicker.js` - contains logic for the file picker component
+* `loadBar.js` - contains progress bar logic
+* `navBar.js` - contains navigation bar logic 
+* `toolTip.js` - contains tool tip logic
 
 The `factories` directory contains javascript that generates repeated content.
 * `chartFactory.js` - generates charts for reports.
