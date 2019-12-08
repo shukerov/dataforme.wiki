@@ -4,6 +4,11 @@ This page points out the weaknesses of dataforme, and things that should be impl
 Brace yourself that list is going to be long...
 
 
+* file picker needs to be improved
+    * it should visibly change on file upload
+    * it should warn user when file is larger than 4GB (browsers can't handle bigger files safely for now).
+    * it should clear report if user has generated one before
+* preview button should only be pressable once
 * content on landing page needs to be edited again
     * it needs pictures of reports
     * needs an iconographic with steps
@@ -24,5 +29,7 @@ Brace yourself that list is going to be long...
 * A smarter command then `yarn run new_webservice`. Would speed up the addition of new web services.
     * it should not only copy boilerplate code but fill it in with the web service name
 * Use `Faker` or something similar to generate fake data faster.
+* website should have an export report functionality, that can optionally anonymize the data.
 * Facebook report fake data needs to be more complete:
     * the list of ad interests and ad interactions are very scarce now.
+* `CTRL+F //TODO` to finish this list
