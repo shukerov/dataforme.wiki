@@ -138,6 +138,6 @@ The `factories` directory contains javascript that generates repeated content.
 * `reportFactory.js` - generates a report consisting of subreports. This factory also contains a `chartFactory`.
 * `insFactory.js` - generates instructions.
 
-The `reportFactory` is best explained with visual examples. Refer to this [page]() for more information.
+The `reportFactory` is best explained with visual examples. Refer to this [page](Report-Factory) for more information.
 
 Finally `clock-chart` contains code for the following graph. This should really be stripped out of this project and imported through webpack as denoted in the [Improvements sections](Improvements).

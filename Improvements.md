@@ -37,4 +37,8 @@ Brace yourself that list is going to be long...
 * Lottie.min.js needs to be installed through webpack not added in js folder
     * this is bad practice as it will be hard to update the library ...
 * Come up with input and output comments and include them above every function
+* Report images are inconsistent
+  * shapes, sizes and box color is not consistent (between Facebook and other instructions).
+  * the size of some of the Tinder images is messed up.
+  * need SPECIFIC conventions for the sizing of the instruction images.
 * `CTRL+F //TODO` to finish this list
