@@ -62,6 +62,9 @@ Every web-service has:
 * `main.js` file which loads the instructions and orchestrates the rendering.
 * `/instructions` directory that contains images, and a `.json` file with written instructions. 
 
+The `webserviceAnalyzer.js` is responsible for extracting the zip file, manipulating the data and storing it as a javascript object. 
+`main.js` then renders the prepared data with the help of `reportFactory.js`.
+
 ## Assets in depth
 
 The assets folder is very standart.
@@ -77,10 +80,64 @@ The `partials` directory contains html markup that repeats across different page
 
 The `styles` directory follows the following conventions:
 * `components` contains styles for components. E.g. `navbar.scss` has the styles for the navigation.
-* `abstracts` contains sass tools, variables, mixins and other config files. E.g. `_globalvariables.scss` file containg all global variables can be found here.
+* `abstracts` contains sass tools, variables, mixins and other config files. E.g. `_globalvariables.scss` file contains all global style variables.
 * `fonts` contains font types for the website.
 
 In the root of styles one can find the `_normalize.scss` and `main.scss`, where `main.scss` contains the application wide style rules.
 
 ## Javascript in depth
+```
+js
+├── analysis
+│   ├── analyzerHelpers.js
+│   ├── baseAnalyzer.js
+│   └── cbChain.js
+├── components
+│   ├── filePicker.js
+│   ├── loadBar.js
+│   ├── navBar.js
+│   └── toolTip.js
+├── factories
+│   ├── chartFactory.js
+│   ├── insFactory.js
+│   └── reportFactory.js
+├── constants.js
+├── helpers.js
+├── lottie.min.js
+├── clock-chart
+│   ├── clock_graph.js
+│   ├── constants.js
+│   ├── draw-utils.js
+│   └── style
+│       └── graph-wrapper.scss
+└── zip-js-modified
+    ├── deflate.js
+    ├── inflate.js
+    ├── zip-fs.js
+    ├── zip.js
+    └── z-worker.js
+```
 
+The `analysis` directory contains `baseAnalyser`, and helpers. Individual web service analysers extend this `baseAnalyser`.
+The `baseAnalyser` is a tiny wrapper over [zip.js](https://github.com/gildas-lormeau/zip.js), which makes working with this library a little bit easier.
+With the help of `cbChain.js`, the callback chains are abstracted, and code is much easier to follow. 
+
+`zip.js` was written years ago, it doesn't take advantage of `async` or classes.
+To make it more compatibale with this project, it was slightly modified to use ES6 classes instead of IIFEs.
+You can find the edited library in the `zip-js-modified` directory.
+
+The `components` directory contains components, that are reused by different web services. Currently the list is pretty small:
+
+* `filePicker.js` - contains logic for filePicker component
+* `loadBar.js` - contains logic for progress bar which is rendered while analyzer runs
+* `navBar.js` - contains navBar logic 
+* `toolTip.js` - contains toolTip logic
+
+The `factories` directory contains javascript that generates repeated content.
+* `chartFactory.js` - generates charts for reports.
+* `reportFactory.js` - generates a report consisting of subreports. This factory also contains a `chartFactory`.
+* `insFactory.js` - generates instructions.
+
+The `reportFactory` is best explained with visual examples. Refer to this [page]() for more information.
+
+Finally `clock-chart` contains code for the following graph. This should really be stripped out of this project and imported through webpack as denoted in the [Improvements sections](Improvements).

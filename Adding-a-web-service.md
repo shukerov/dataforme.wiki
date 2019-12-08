@@ -74,8 +74,8 @@ Finally we will make the new webservice accesible from the landing page. Open `s
 ```
 
 ### Adding instructions
-To add an instruction set add the webservice to `src/js/constants.js` like so:
-```javascvript
+To add an instruction set, add the webservice to `src/js/constants.js` like so:
+```javascript
 ...
 const WEBSITES = ['facebook', 'spotify', 'tinder', 'webservice'];
 ...

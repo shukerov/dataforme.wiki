@@ -4,6 +4,7 @@ This page points out the weaknesses of dataforme, and things that should be impl
 Brace yourself that list is going to be long...
 
 
+* go through dev dependencies and remove unused ones...
 * file picker needs to be improved
     * it should visibly change on file upload
     * it should warn user when file is larger than 4GB (browsers can't handle bigger files safely for now).
@@ -32,4 +33,8 @@ Brace yourself that list is going to be long...
 * website should have an export report functionality, that can optionally anonymize the data.
 * Facebook report fake data needs to be more complete:
     * the list of ad interests and ad interactions are very scarce now.
+* Clock graph needs to be extracted from this project.
+* Lottie.min.js needs to be installed through webpack not added in js folder
+    * this is bad practice as it will be hard to update the library ...
+* Come up with input and output comments and include them above every function
 * `CTRL+F //TODO` to finish this list
