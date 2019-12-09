@@ -45,7 +45,7 @@ Once you clone this repo, the directory structure should look something like thi
 # Source Code Overview
 
 All source code can be found in the `src/` directory. Quick overview:
-* `pages` diretory contains all web service pages, and the index page. [Read More ...](#pages-in-depth)
+* `pages` directory contains all web service pages, and the index page. [Read More ...](#pages-in-depth)
 * `assets` directory contains images, icons, fonts and partials. [Read More...](#assets-in-depth)
 * `assets/styles` directory contains all css. This project uses Sass for styling. [Read More...](#styles-in-depth)
 * `js` directory containing all javascript files. [Read More...](#javascript-in-depth)
@@ -53,9 +53,9 @@ All source code can be found in the `src/` directory. Quick overview:
 ## Pages in depth
 
 Every directory under `pages` represents an individual web service page.
-They all folow the format of `page-<web-service-name>`, with the exception of `page-index` which is the landing page of the website.
+They all follow the format of `page-<web-service-name>`, with the exception of `page-index` which is the landing page of the website.
 
-Every web-service has:
+Every web service has:
 * `webserviceAnalyzer.js` file which handles the unzipping and analysis of the zip files.
 * `webservice.html` file which contains the markup for the given web service.
 * `webservice.scss` file for page-specific styles. 
@@ -70,11 +70,12 @@ The `webserviceAnalyzer.js` is responsible for extracting the zip file, manipula
 The assets folder is very standard.
 
 All images can be found under `images`, they are further broken down into:
-* `logos` directory containing webservices logos.
+* `logos` directory containing web services logos.
 * `report-icons` directory containing `svg` icons for the report pages.
 * `components` directory containing images for js components. For example the arrows for instructions, or the tooltip images.
 
 The `partials` directory contains html markup that repeats across different pages. Currently that is the navigation, footer and header markup.
+
 
 ## Styles in depth
 
@@ -84,6 +85,7 @@ The `styles` directory follows the following conventions:
 * `fonts` contains font types for the website.
 
 In the root of styles one can find the `_normalize.scss` and `main.scss`, where `main.scss` contains the application wide style rules.
+
 
 ## Javascript in depth
 ```
@@ -123,7 +125,7 @@ The `baseAnalyser` is a tiny wrapper over [zip.js](https://github.com/gildas-lor
 With the help of `cbChain.js`, the callback chains are abstracted, and code is much easier to follow. 
 
 `zip.js` was written years ago, it doesn't take advantage of `async` or classes.
-To make it more compatibale with this project, it was slightly modified to use ES6 classes instead of IIFEs.
+To make it more compatible with this project, it was slightly modified to use ES6 classes instead of IIFEs.
 You can find the edited library in the `zip-js-modified` directory.
 
 The `components` directory contains components, that are reused by different web services. Currently the list is pretty small:

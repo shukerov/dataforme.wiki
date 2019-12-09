@@ -1,5 +1,5 @@
 The [report factory](https://github.com/shukerov/dataforme/blob/master/src/js/factories/reportFactory.js) is the code responsible for rendering the reports.
-The constructor takes in a colorscheme argument, which determines the color of the graphs rendered. It defaults to blue if nothing is passed in.
+The constructor takes in a `colorscheme` argument, which determines the color of the graphs rendered. It defaults to blue if nothing is passed in.
 Upon class instantiation the presence of a `div` with an id of `report` is expected in the `DOM`.
 If you inspect its constructor you will also notice that it has a `chartFactory` within it.
 
