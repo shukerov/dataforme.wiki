@@ -8,14 +8,18 @@ Digital privacy has been a concern for users since the web was created. In order
 These laws were anticipated and needed for a long time. Their implementation is a step in the right direction, however a lot of problems remain.
 
 The majority of users remain unaware of their rights to access. A survey conducted in Denmark concerning the GDPR with a sample size of 27,524 people yielded the following results:
+
+
 ![statista right of access survey](images/introduction/statista-survey.png)
+
+
 The majority of users fall into the category of *never heard of it*, or *never exercised their right*. These numbers would be even more concerning in countries outside of the European Union.
 
 The data presented to users is also often incomplete, erroneous, and lacks any sort of documentation.
 
 An example of incompleteness is Spotify. Until recently they would only present their user with the last 3 months of data. During the making of this project they increased that amount to a year, however that is still not everything they have. Their most recent *Spotify Rewind Report* includes data from more than a year back.
 
-An example of erroneous data would be some of the Facebook messages data. Some of the call durations presented span more than a few days. This wiki aims to record problems with the data as well. Visit[Data Problems](data-problems) page to see the current list. 
+An example of erroneous data would be some of the Facebook messages data. Some of the call durations presented span more than a few days. This wiki aims to record problems with the data as well. Visit [Data Problems](data-problems) page to see the current list. 
 
 
 # About this Project
