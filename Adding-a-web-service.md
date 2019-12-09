@@ -1,5 +1,3 @@
-# How to add a new webservice.
-
 **Note**: None of this is automated yet. Having scripts to create boilerplate files would be nice.
 
 ## An overview of the process

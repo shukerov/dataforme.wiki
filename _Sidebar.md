@@ -1,10 +1,10 @@
 ## Table of Contents
 * [Home](home)
 * [Introduction](introduction)
-* [About](about)
 * [Understanding DataForMe](understanding-dataforme)
 * [Report Factory](report-factory)
 * [Adding a Web Service](adding-a-web-service)
 * [Future Plans](future-plans)
 * [Why This Project SUCKS](why-this-project-sucks)
 * [Data problems](data-problems)
+* [Credits](credits)
