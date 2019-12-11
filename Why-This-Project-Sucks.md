@@ -1,10 +1,10 @@
 This page points out the weaknesses of dataforme, and things that will be implemented in the near future. 
 
+Crossed off items, have been completed.
 
 Brace yourself that list is going to be long...
 
-
-Critical:
+# Critical
 
 * Go through dev dependencies and remove unused ones...
 * ~The code needs to be analyzed with sonar cloud or similar code climate technology.~
@@ -25,7 +25,7 @@ Critical:
   * the size of some of the Tinder images is messed up.
   * need SPECIFIC conventions for the sizing of the instruction images.
 
-Should have list:
+# Should have 
 
 * A smarter command than `yarn run new_webservice`. Would speed up the addition of new web services.
     * it should not only copy boilerplate code but fill it in with the web service name

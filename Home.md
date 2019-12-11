@@ -1,4 +1,4 @@
-![temporary logo](images/logo.jpg)
+![temporary logo](images/logo.png)
 # Welcome to the Data For Me wiki!
 
 
