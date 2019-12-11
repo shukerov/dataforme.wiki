@@ -8,6 +8,7 @@ Brace yourself that list is going to be long...
 
 * Go through dev dependencies and remove unused ones...
 * ~The code needs to be analyzed with sonar cloud or similar code climate technology.~
+* The documentation is lacking explanation for some parts of the project.
 * The tests are inexistant basically.
     * sample zip files need to be generated
     * unzipping and rendering on the page needs to be tested for each web service
