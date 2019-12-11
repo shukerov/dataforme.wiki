@@ -1,5 +1,6 @@
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=dataforme-logo]]
-Welcome to the Data For Me wiki!
+![temporary logo](images/logo.jpg)
+# Welcome to the Data For Me wiki!
+
 
 **This projects mission is to provide users with more control over their personal data.**
 
