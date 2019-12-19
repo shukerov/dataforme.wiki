@@ -96,7 +96,7 @@ js
 │   └── cbChain.js
 ├── components
 │   ├── filePicker.js
-│   ├── loadBar.js
+│   ├── loadScreen.js
 │   ├── navBar.js
 │   └── toolTip.js
 ├── factories
@@ -131,7 +131,7 @@ You can find the edited library in the `zip-js-modified` directory.
 The `components` directory contains components, that are reused by different web services. Currently the list is pretty small:
 
 * `filePicker.js` - contains logic for the file picker component
-* `loadBar.js` - contains progress bar logic
+* `loadScreen.js` - contains progress bar logic
 * `navBar.js` - contains navigation bar logic 
 * `toolTip.js` - contains tool tip logic
 
