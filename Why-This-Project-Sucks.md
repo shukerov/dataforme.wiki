@@ -40,9 +40,10 @@ Brace yourself that list is going to be long...
 * ~Loading screen needs to be better styled~.
 * Report pages need instructions of how to request data deletion
 * The navigation is not very user friendly right now...
-    * needs to be moved to the left hand side
+    * ~needs to be moved to the left hand side~
     * changed to a hamburger
-    * bigger for mobile
+    * needs to hide if user presses outside of nav
+    * ~bigger for mobile~
 * Use `Faker` or something similar to generate fake data faster.
 * Website should have an export report functionality, that can optionally anonymize the data.
 * Clock graph needs to be extracted from this project.
