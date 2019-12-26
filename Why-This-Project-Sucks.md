@@ -12,9 +12,9 @@ Brace yourself that list is going to be long...
 * The tests are inexistant basically.
     * sample zip files need to be generated
     * unzipping and rendering on the page needs to be tested for each web service
-* The website needs to be GDPR compliant
-    * Google Analytics needs to be removed (won't be able to tell what to work on the most)
-    * Need to confirm that website doesn't store cookies or any other user data.
+* ~The website needs to be GDPR compliant~
+    * ~Google Analytics needs to be removed (won't be able to tell what to work on the most)~
+    * ~Need to confirm that website doesn't store cookies or any other user data.~
 * Content on landing page needs to be edited again
     * it needs pictures of reports
     * needs an iconographic with steps
@@ -25,6 +25,7 @@ Brace yourself that list is going to be long...
   * shapes, sizes and box color is not consistent (between Facebook and other instructions).
   * the size of some of the Tinder images is messed up.
   * need SPECIFIC conventions for the sizing of the instruction images.
+* Credits page
 
 # Should have 
 
