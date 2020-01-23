@@ -36,8 +36,8 @@ Brace yourself that list is going to be long...
     * it should warn user when file is larger than 4GB (browsers can't handle bigger files safely for now).
     * it should clear report if user has generated one before
 * Preview button should only be pressable once
-* Facebook report fake data needs to be more complete:
-    * the list of ad interests and ad interactions are very scarce now.
+* ~Facebook report fake data needs to be more complete:~
+    * ~the list of ad interests and ad interactions are very scarce now.~
 * ~Loading screen needs to be better styled~.
 * Report pages need instructions of how to request data deletion
 * The navigation is not very user friendly right now...
