@@ -1,4 +1,14 @@
-**Note**: None of this is automated yet. Having scripts to create boilerplate files would be nice.
+**Note**: None of this is automated yet. Having scripts to create boilerplate files would be nice. There is a package.json command
+that will copy all skeleton files, but it is up to the user to change names and etc. Since the project is already dependent on Node.js in development,
+writing JS scripts to automate that process would be great.
+
+To run the current basic command use:
+```
+yarn run new_webservice
+
+// this basic command will just does the following under the hood
+cp -r ./skeleton/ src/pages/page-webservice
+``` 
 
 ## An overview of the process
 1. [Create a folder `page-<webservice>` in src](#initialize).

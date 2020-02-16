@@ -15,17 +15,17 @@ Brace yourself that list is going to be long...
 * ~The website needs to be GDPR compliant~
     * ~Google Analytics needs to be removed (won't be able to tell what to work on the most)~
     * ~Need to confirm that website doesn't store cookies or any other user data.~
-* Content on landing page needs to be edited again
-    * it needs pictures of reports
-    * needs an iconographic with steps
-    * needs sample pictures from report
+* ~Content on landing page needs to be edited again~
+    * ~it needs pictures of reports~
+    * ~needs an iconographic with steps~
+    * ~needs sample pictures from report~
 * Lottie.min.js needs to be installed through webpack not added in js folder
     * this is bad practice as it will be hard to update the library ...
 * Report images are inconsistent
-  * shapes, sizes and box color is not consistent (between Facebook and other instructions).
-  * the size of some of the Tinder images is messed up.
+  * ~shapes, sizes and box color is not consistent (between Facebook and other instructions).~
+  * ~the size of some of the Tinder images is messed up.~
   * need SPECIFIC conventions for the sizing of the instruction images.
-* Credits page
+* ~Credits page~
 
 # Should have 
 

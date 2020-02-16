@@ -126,7 +126,8 @@ With the help of `cbChain.js`, the callback chains are abstracted, and code is m
 
 `zip.js` was written years ago, it doesn't take advantage of `async` or classes.
 To make it more compatible with this project, it was slightly modified to use ES6 classes instead of IIFEs.
-You can find the edited library in the `zip-js-modified` directory.
+You can find the edited library in the `zip-js-modified` directory. If people are interested in the project, I will try to rewrite the library, so that
+callback hell is avoided all together.
 
 The `components` directory contains components, that are reused by different web services. Currently the list is pretty small:
 
@@ -142,4 +143,4 @@ The `factories` directory contains javascript that generates repeated content.
 
 The `reportFactory` is best explained with visual examples. Refer to this [page](Report-Factory) for more information.
 
-Finally `clock-chart` contains code for the following graph. This should really be stripped out of this project and imported through webpack as denoted in the [Improvements sections](Improvements).
+Finally `clock-chart` contains code for the following graph. This should really be stripped out of this project and imported through webpack as denoted in the [Why this project SUCKS section](why-this-project-sucks).

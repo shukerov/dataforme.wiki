@@ -24,6 +24,7 @@ Here is an example of how to start using this factory:
 ```
 
 The generated report from the code above would look like this:
+
 ![icon-list example](images/reportFactory/icon-list-example.png)
 
 As you can see the `icon-list` type expects each report item to have an icon, a label, important text, and some tooltip text.
@@ -50,6 +51,7 @@ The rest of this page will contain example code for different report items, and 
  
   rRender.add(reportItems, 'big-icon-list', subreport);
 ```
+
 ![big-icon-list example](images/reportFactory/big-icon-list-example.png)
 
 ### List
@@ -66,6 +68,7 @@ The rest of this page will contain example code for different report items, and 
 
   rRender.add(reportItems, 'list', subreport);
 ```
+
 ![list example](images/reportFactory/list-example.png)
 
 ### List Headings
@@ -101,4 +104,5 @@ It takes a regular javascript object and turns it into the card format displayed
 
   rRender.add(reportItems, 'list-headings', subreport);
 ```
+
 ![card example](images/reportFactory/card-example.png)
